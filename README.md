@@ -1,16 +1,24 @@
-## Hi there 👋
+### Final readme file: 
 
-<!--
-**nathanmordecai-bot/nathanmordecai-bot** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi there, I'm Mordecai! 👋🏽
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About Me 🚀
+
+```mordecai@portfolio:~$ whoami
+
+   __  __               _                _ 
+ |  \/  |             | |              (_)
+ | \  / | ___  _ __ __| | ___  ___ __ _ _ 
+ | |\/| |/ _ \| '__/ _` |/ _ \/ __/ _` | |
+ | |  | | (_) | | | (_| |  __/ (_| (_| | |
+ |_|  |_|\___/|_|  \__,_|\___|\___\__,_|_|
+                                          
+                                          
+DevOps Engineer | Automation Enthusiast
+
+> Focused on CI/CD, Infrastructure as Code, and making developers' lives easier.
+
+📍 Based in Bucharest, RO
+💼  Open to new opportunities
+📧  nathanmordecai@gmail.com
